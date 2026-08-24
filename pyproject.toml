@@ -1,0 +1,25 @@
+[project]
+name = "web3id-intelligence"
+version = "2.1.0"
+description = "Web3ID Intelligence API — 359 market intelligence endpoints for AI agents. Crypto, DeFi, FX, weather."
+requires-python = ">=3.11"
+dependencies = ["fastmcp>=2.0", "httpx"]
+
+[tool.mcpize]
+server_name = "web3id-intelligence"
+display_name = "Web3ID Intelligence API"
+description = "Real-time crypto market intelligence, DeFi analytics (8000+ protocols), FX rates (166 currencies), and environmental data. Powered by web3id.xyz x402 API on Base L2."
+
+[tool.mcpize.pricing]
+model = "freemium"
+free_tier = { calls_per_day = 10 }
+pro_tier = { price_usd_month = 19, calls_per_day = -1 }
+enterprise_tier = { price_usd_month = 99 }
+
+[tool.mcpize.tags]
+categories = ["crypto", "defi", "finance", "data", "weather"]
+keywords = ["bitcoin", "ethereum", "market-data", "trading", "tvl", "exchange-rates"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
