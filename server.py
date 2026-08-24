@@ -135,7 +135,7 @@ def get_fx_rate(base: str = "USD", symbols: str = "EUR,GBP,JPY,CNY") -> str:
         base: Base currency code (default USD).
         symbols: Comma-separated target currency codes.
     """
-    d = _get("fx/latest", {"base": base, "symbols": symbols})
+    d = _get("fx/rates", {"base": base, "symbols": symbols})
     return json.dumps(d, indent=1)
 
 

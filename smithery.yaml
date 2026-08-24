@@ -1,0 +1,20 @@
+version: "v1"
+name: web3id-intelligence
+displayName: Web3ID Intelligence API
+description: Real-time crypto market intelligence, DeFi analytics (8000+ protocols), FX rates (166 currencies), weather data for AI agents. Powered by web3id.xyz x402 API on Base L2.
+repository: https://github.com/a145137265/web3id-intelligence-mcp
+homepage: https://web3id.xyz
+api:
+  type: stdio
+  command: python
+  args:
+    - /root/web3id-mcp/server.py
+  env:
+    WEB3ID_API: https://web3id.xyz
+meta:
+  useCase: Market intelligence for AI trading assistants
+  categories:
+    - crypto
+    - defi
+    - finance
+    - weather
